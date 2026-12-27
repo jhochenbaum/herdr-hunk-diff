@@ -35,18 +35,18 @@
     "test:watch": "vitest"
   },
   "dependencies": {
-    "hunkdiff": "0.25.0",
+    "hunkdiff": "0.26.0",
     "smol-toml": "^1.9.0"
   },
   "devDependencies": {
     "@eslint/js": "^9.39.5",
-    "@types/node": "^22.20.5",
+    "@types/node": "^22.20.8",
     "eslint": "^9.39.5",
-    "eslint-config-prettier": "^10.1.8",
-    "globals": "^17.14.0",
-    "prettier": "^3.10.1",
+    "eslint-config-prettier": "^10.2.0",
+    "globals": "^17.15.0",
+    "prettier": "^3.10.3",
     "typescript": "^5.6.0",
-    "typescript-eslint": "^8.72.2",
-    "vitest": "^5.1.0"
+    "typescript-eslint": "^8.76.0",
+    "vitest": "^5.1.2"
   }
 }
